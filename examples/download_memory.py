@@ -10,7 +10,7 @@ def main():
     while not sb.connect(DeviceType.BIOPOINT_V1_3):
         continue
 
-    kb = sb.start_memory_download()
+    kb = sb.start_memory_download(True)
     print(f"Start memory download for {kb} KB")
 
     ecg_data = []
