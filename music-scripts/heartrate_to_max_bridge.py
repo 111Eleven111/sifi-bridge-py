@@ -4,9 +4,7 @@ import sifi_bridge_py as sbp
 import logging
 import time
 import os
-import csv
 
-from datetime import datetime
 from sifi_bridge_py.sifi_bridge import DeviceType, ListSources
 from pythonosc import udp_client
 
